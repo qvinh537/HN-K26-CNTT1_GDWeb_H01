@@ -3,7 +3,7 @@
 - **Mã đề:** 12
 - **Họ tên: Phạm Quang Vinh**
 - **Lớp: CNTT1**
-- **Link repository:**
+- **Link repository: https://github.com/qvinh537/HN-K26--CNTT1_GDWeb_H01**
 - **Hệ điều hành (Windows):**
 - **Trình duyệt dùng để kiểm tra (Chrome):**
 
