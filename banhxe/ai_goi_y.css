@@ -1,0 +1,33 @@
+/* CSS do AI viết theo yêu cầu Mục 4.7 (có 3 lỗi). KHÔNG sửa file này. */
+img {
+  width: 100%;
+  height: 300px;
+}
+
+.layout {
+  flex-direction: column;
+}
+
+.sidebar {
+  width: auto;
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    flex-direction: row;
+  }
+
+  .sidebar {
+    width: 240px;
+  }
+
+  .card {
+    flex-basis: 33.33%;
+  }
+}
+
+@media (min-width: 768px) {
+  .card {
+    flex-basis: 48%;
+  }
+}

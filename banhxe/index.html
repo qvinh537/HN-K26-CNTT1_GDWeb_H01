@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bánh Xe Bike - Xe đạp chính hãng</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Bánh Xe Bike</a>
+      <nav class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#xe-dap">Xe đạp</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="lai-thu.html">Lái thử</a></li>
+        </ul>
+      </nav>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+      <form class="search-form">
+        <label for="">Tìm xe</label>
+        <input type="text" id="tu-khoa" placeholder="Tên mẫu xe...">
+        <button type="submit">Tìm</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container"> <!-- doi thanh main -->
+    <h1>Đạp xe khỏe, đi phố vui</h1>
+
+    <div class="layout">
+      <aside class="sidebar"> <!-- doi thanh aside -->
+        <h2>Bộ lọc</h2>
+        <ul>
+          <li>Xe đường phố</li>
+          <li>Xe địa hình</li>
+          <li>Xe trẻ em</li>
+          <li>Dưới 5 triệu</li>
+        </ul>
+      </aside>
+      <div class="content">
+        <section id="xe-dap">
+          <h2 class="section-title">Xe đạp nổi bật</h2>
+          <div class="card-list">
+            <article class="card">
+              <span class="badge">-15%</span>
+              <img src="images/xe-dap-1.jpg" alt="#xe-dap" width="600" height="400">
+              <h3>City Breeze</h3>
+              <p>Khung nhôm, 7 tốc độ.</p>
+              <div class="card-footer">
+                <span class="price">4.200.000đ</span>
+                <a class="btn" href="lai-thu.html">Đặt ngay</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/xe-dap-2.jpg" alt="#xe-dap" width="600" height="400">
+              <h3>Mountain X</h3>
+              <p>Phuộc nhún, phanh đĩa.</p>
+              <div class="card-footer">
+                <span class="price">6.900.000đ</span>
+                <a class="btn" href="lai-thu.html">Đặt ngay</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/xe-dap-3.jpg" alt="#xe-dap" width="600" height="400">
+              <h3>Kid Star</h3>
+              <p>Cho bé 6–10 tuổi.</p>
+              <div class="card-footer">
+                <span class="price">2.300.000đ</span>
+                <a class="btn" href="lai-thu.html">Đặt ngay</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/xe-dap-4.jpg" alt="#xe-dap" width="600" height="400">
+              <h3>Road Pro</h3>
+              <p>Khung carbon, 18 tốc độ.</p>
+              <div class="card-footer">
+                <span class="price">12.500.000đ</span>
+                <a class="btn" href="lai-thu.html">Đặt ngay</a>
+              </div>
+            </article>
+            <article class="card">
+              <span class="badge">-15%</span>
+              <img src="images/xe-dap-5.jpg" alt="#xe-dap" width="600" height="400">
+              <h3>Fold Mini</h3>
+              <p>Gấp gọn, nặng 11 kg.</p>
+              <div class="card-footer">
+                <span class="price">5.400.000đ</span>
+                <a class="btn" href="lai-thu.html">Đặt ngay</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/xe-dap-6.jpg" alt="#xe-dap" width="600" height="400">
+              <h3>Retro Classic</h3>
+              <p>Kiểu cổ điển, giỏ mây.</p>
+              <div class="card-footer">
+                <span class="price">3.600.000đ</span>
+                <a class="btn" href="lai-thu.html">Đặt ngay</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="bang-gia">
+          <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Bảng giá" và bảng -->
+           <h2 class="section-title">Bảng giá</h2>
+           <caption>Giá theo khung và size</caption>
+           <table>
+            <thead>
+              <tr>
+                <th scope="col">Mẫu xe</th>
+                <th scope="col">Khung</th>
+                <th scope="col">Size</th>
+                <th scope="col">Giá (đồng)</th>
+              </tr>
+            </thead>
+            <tbody>
+             <tr>
+                <td rowspan="2">City Breeze</td>
+                <td>Nhôm</td>
+                <td>S</td>
+                <td>4.200.000</td>
+              </tr>
+              <tr>
+                <td>Nhôm</td>
+                <td>M</td>
+                <td>4.500.000</td>
+              </tr>
+              <tr>
+                <td rowspan="2">Mountain X</td>
+                <td>Nhôm</td>
+                <td>M</td>
+                <td>6.900.000</td>
+              </tr>
+              <tr>
+                <td>Carbon</td>
+                <td>L</td>
+                <td>12.500.000</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="4">Lắp ráp và bào dưỡng lần đầu miễn phí</td>
+              </tr>
+            </tfoot>
+           </table>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"> <!-- doi thanh footer -->
+    <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Bánh Xe Bike</h3>
+          <p>Bánh Xe Bike – 102 Láng Hạ, Hà Nội</p>
+          <p><a href="https://www.facebook.com/banhxe.demo" target="_blank" rel="noopener">Facebook Bánh Xe Bike</a></p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <p>Mở cửa 8:00 – 21:00 hằng ngày.</p>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>

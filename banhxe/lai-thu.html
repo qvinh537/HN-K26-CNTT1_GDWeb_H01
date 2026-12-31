@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt lái thử – Bánh Xe Bike</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Bánh Xe Bike</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#xe-dap">Xe đạp</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="lai-thu.html">Lái thử</a></li>
+        </ul>
+      </nav>
+      <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+      <form class="search-form" method="post" action="xac-nhan.html">
+        <label for="tu-khoa">Tìm xe</label>
+        <input type="text" id="tu-khoa" name="tu_khoa" placeholder="Tên mẫu xe...">
+        <button type="submit">Tìm</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt lái thử</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="test-form" method="post" action="xac-nhan.html">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+        <label for="dien-thoai">Số điện thoại</label>
+        <input type="tel" id="dien-thoai" name="dien_thoai" required pattern="0[0-9]{9}">
+      </p>
+      <p>
+        <label for="ngay-thu">Ngày lái thử</label>
+        <input type="date" id="ngay-thu" name="ngay_thu" required>
+      </p>
+      <p>
+        <label for="">Mẫu xe</label>
+        <select id="mau-xe" name="mau_xe" required>
+          <option value="">-- Chọn --</option>
+          <option value="city-breeze">City Breeze</option>
+          <option value="mountain-x">Mountain X</option>
+          <option value="road-pro">Road Pro</option>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="chieu-cao">Chiều cao (cm)</label>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô chieu_cao -->
+         <input type="number" name="chieu_cao" id="chieu-cao" min="120" max="200" value="165">
+      </p>
+      <p>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+        Loại xe:
+        <input type="radio" id="loai-xe-pho" name="loai_xe" value="pho" checked> <label for="loai-xe-pho">Đường phố</label>
+        <input type="radio" id="loai-xe-dia-hinh" name="loai_xe" value="dia-hinh" checked> <label for="loai-xe-dia-hinh">Địa hình</label>
+        <input type="radio" id="loai-xe-tre-em" name="loai_xe" value="tre-em" checked> <label for="loai-xe-tre-em">Trẻ em</label>
+      </p>
+      <p>
+        Phụ kiện:
+        <input type="checkbox" id="phu-kien-mu" name="phu_kien" value="mu"> <label for="phu-kien-mu">Mũ bảo hiểm</label>
+        <input type="checkbox" id="phu-kien-den" name="phu_kien" value="den"> <label for="phu-kien-den">Đèn xe</label>
+      </p>
+      <p>
+        <label for="ghi-chu">Ghi chú</label>
+        <textarea id="ghi-chu" name="ghi_chu" rows="4" maxlength="200"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="200" cho textarea -->
+      </p>
+      <p>
+        <button type="submit">Đặt lịch</button>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Bánh Xe Bike</h3>
+          <p>Bánh Xe Bike – 102 Láng Hạ, Hà Nội</p>
+          <p><a href="https://www.facebook.com/banhxe.demo" target="_blank" rel="noopener">Facebook Bánh Xe Bike</a></p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <p>Mở cửa 8:00 – 21:00 hằng ngày.</p>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>
